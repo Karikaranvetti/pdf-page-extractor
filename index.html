@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PDF Page Extractor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>PDF Page Extractor</h1>
+      <p class="lead">Upload a PDF, choose a page range, and download the extracted pages — everything runs in your browser.</p>
+    </header>
+
+    <form id="extractForm" class="card" onsubmit="return false;">
+      <label class="file-label">
+        <span>Select PDF file</span>
+        <input id="fileInput" type="file" accept="application/pdf" />
+      </label>
+
+      <div class="inputs">
+        <div class="number-field">
+          <label for="fromPage">From</label>
+          <input id="fromPage" type="number" min="1" placeholder="e.g., 67" />
+        </div>
+        <div class="number-field">
+          <label for="toPage">To</label>
+          <input id="toPage" type="number" min="1" placeholder="e.g., 147" />
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="extractBtn" class="btn" type="button">Extract</button>
+        <button id="resetBtn" class="btn btn-ghost" type="button">Reset</button>
+      </div>
+
+      <div id="status" class="status" aria-live="polite"></div>
+    </form>
+
+    <section class="notes card">
+      <h2>How it works</h2>
+      <ol>
+        <li>Choose a PDF from your device.</li>
+        <li>Enter the start and end page numbers (1-based).</li>
+        <li>Click <strong>Extract</strong> — the new PDF will download automatically.</li>
+      </ol>
+      <p class="muted">No file is uploaded to any server — extraction happens locally in your browser.</p>
+    </section>
+
+    <footer class="foot">
+      <small>Open-source · Use responsibly · <a href="https://github.com/">GitHub</a></small>
+    </footer>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
