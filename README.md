@@ -27,5 +27,3 @@ A small open-source tool that runs completely in the browser to extract page ran
 ## License
 MIT License — feel free to reuse and modify.
 
----
-If you'd like, I can also prepare a ready-to-upload ZIP file with these files so you can directly push to GitHub. Let me know!
